@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>الدورات - شيفرة كود</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">شيفرة كود</a>
+      <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="courses.html">الدورات</a>
+        <a href="portfolio.html">أعمالنا</a>
+        <a href="contact.html">تواصل</a>
+        <button id="openBookingBtn2" class="btn-ghost">احجز دورة</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>دوراتنا</h2>
+    <div id="coursesGrid" class="grid-cards">
+      <!-- سيتم توليد الكروت بواسطة script.js -->
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 شيفرة كود</p>
+    </div>
+  </footer>
+
+  <!-- reuse booking modal -->
+  <div id="bookingModal" class="modal" aria-hidden="true"> 
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModalBtn2">&times;</button>
+      <h3 id="modalTitle">نموذج حجز دورة</h3>
+      <form id="bookingForm">
+        <label>الاسم الكامل
+          <input type="text" id="b_name" required />
+        </label>
+        <label>رقم الجوال
+          <input type="tel" id="b_phone" required />
+        </label>
+        <label>البريد الإلكتروني
+          <input type="email" id="b_email" required />
+        </label>
+        <label>اختيار الدورة
+          <select id="b_course" required></select>
+        </label>
+        <div class="modal-actions">
+          <button type="submit" class="btn">إرسال الحجز</button>
+          <button type="button" id="modalCancel" class="btn-ghost">إغلاق</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>

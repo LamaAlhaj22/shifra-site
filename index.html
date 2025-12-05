@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>شيفرة كود - الرئيسية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">شيفرة كود</a>
+      <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="courses.html">الدورات</a>
+        <a href="portfolio.html">أعمالنا</a>
+        <a href="contact.html">تواصل</a>
+        <button id="openBookingBtn" class="btn-ghost">احجز دورة</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>تعلّمي البرمجة بطريقة عملية وممتعة</h1>
+          <p>شيفرة كود تقدم دورات تدريبية عملية مع مشاريع حقيقية ودعم مستمر لمساعدتك تبدأ في سوق العمل.</p>
+          <div class="hero-actions">
+            <a class="btn" href="courses.html">عرض الدورات</a>
+            <button id="heroBookBtn" class="btn-outline">احجز دورة</button>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://picsum.photos/seed/codehero/900/600" alt="Hero Image" />
+        </div>
+      </div>
+    </section>
+
+    <section class="about container">
+      <h2>من نحن</h2>
+      <p>شيفرة كود منصة تدريبية متخصصة في بناء مهارات البرمجة والتطوير من خلال دورات عملية ومشاريع تطبيقية.</p>
+    </section>
+
+    <section class="features container">
+      <div class="feature-card">
+        <h3>مدربون خبراء</h3>
+        <p>محترفون لديهم خبرة سوق العمل ويقدّمون محتوى عملي.</p>
+      </div>
+      <div class="feature-card">
+        <h3>مشاريع تطبيقية</h3>
+        <p>تطبّقين ما تتعلّمينه على مشاريع حقيقية لبناء بورتفوليو قوي.</p>
+      </div>
+      <div class="feature-card">
+        <h3>شهادة</h3>
+        <p>شهادة إتمام لكل دورة تساعد في السيرة الذاتية.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 شيفرة كود — كل الحقوق محفوظة</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">Instagram</a> |
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Modal (مشترك) -->
+  <div id="bookingModal" class="modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModalBtn">&times;</button>
+      <h3 id="modalTitle">نموذج حجز دورة</h3>
+      <form id="bookingForm">
+        <label>الاسم الكامل
+          <input type="text" id="b_name" required />
+        </label>
+        <label>رقم الجوال
+          <input type="tel" id="b_phone" required />
+        </label>
+        <label>البريد الإلكتروني
+          <input type="email" id="b_email" required />
+        </label>
+        <label>اختيار الدورة
+          <select id="b_course" required></select>
+        </label>
+        <div class="modal-actions">
+          <button type="submit" class="btn">إرسال الحجز</button>
+          <button type="button" id="modalCancel" class="btn-ghost">إغلاق</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>

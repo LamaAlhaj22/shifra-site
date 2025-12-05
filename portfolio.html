@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>أعمالنا - شيفرة كود</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">شيفرة كود</a>
+      <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="courses.html">الدورات</a>
+        <a href="portfolio.html">أعمالنا</a>
+        <a href="contact.html">تواصل</a>
+        <button id="openBookingBtn3" class="btn-ghost">احجز دورة</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>معرض الأعمال</h2>
+    <div class="gallery-grid" id="galleryGrid">
+      <img src="https://picsum.photos/seed/p1/600/400" alt="work 1" />
+      <img src="https://picsum.photos/seed/p2/600/400" alt="work 2" />
+      <img src="https://picsum.photos/seed/p3/600/400" alt="work 3" />
+      <img src="https://picsum.photos/seed/p4/600/400" alt="work 4" />
+      <img src="https://picsum.photos/seed/p5/600/400" alt="work 5" />
+      <img src="https://picsum.photos/seed/p6/600/400" alt="work 6" />
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 شيفرة كود</p>
+    </div>
+  </footer>
+
+  <!-- Image viewer modal -->
+  <div id="imgModal" class="modal" aria-hidden="true">
+    <div class="modal-box img-modal">
+      <button class="modal-close" id="closeImgModal">&times;</button>
+      <img id="largeImage" src="" alt="Large view" />
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
